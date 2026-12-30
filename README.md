@@ -46,4 +46,4 @@ Tools & Technologies
 Microsoft Office
 Git & GitHub
 Other tools used during lab tasks
-Submitted By: Ayyan Naseer Department of Computer Engineering University of Engineering & technology,lahore
+Submitted By: Abdul Rehman Department of Computer Engineering University of Engineering & technology,lahore
